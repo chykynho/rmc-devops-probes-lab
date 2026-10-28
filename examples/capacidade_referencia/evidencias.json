@@ -1,0 +1,36 @@
+{
+  "utc": "2026-10-26T21:37:40.266243+00:00",
+  "python": "3.12.14",
+  "matplotlib": "3.10.8",
+  "tipo": "simulação local de CPU requests; sem Kubernetes",
+  "base_repositorio": "44ef59b4853cf34a7a38fc6b018f0bc15fba3fd4",
+  "request_mcpu": 500,
+  "resultados": [
+    {
+      "cenario": "Inicial",
+      "desejadas": 2,
+      "agendadas": 2,
+      "pendentes": 0,
+      "request_mcpu": 500
+    },
+    {
+      "cenario": "Expansão solicitada",
+      "desejadas": 6,
+      "agendadas": 4,
+      "pendentes": 2,
+      "request_mcpu": 500
+    },
+    {
+      "cenario": "Capacidade adicional",
+      "desejadas": 6,
+      "agendadas": 6,
+      "pendentes": 0,
+      "request_mcpu": 500
+    }
+  ],
+  "fragmentacao_livre_mcpu": 800,
+  "fragmentacao_pending": 1,
+  "codigo_sha256": "42478917f8b30b1d4f26b7a3c67b5453174d90a6c4af8a4656c0f4cef4c02608",
+  "notebook_fonte_sha256": "2073102d69142fcf8846fb774968493c28f0ff8553689c8cda271663e6425605",
+  "limite": "Agendamento simulado não comprova Running, Ready ou provisionamento de nós."
+}

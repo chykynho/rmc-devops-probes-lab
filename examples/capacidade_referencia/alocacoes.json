@@ -1,0 +1,135 @@
+{
+  "cenarios": [
+    {
+      "desired": 2,
+      "scheduled": 2,
+      "pending": 0,
+      "request_mcpu": 500,
+      "remaining": {
+        "no-01": 0,
+        "no-02": 1000
+      },
+      "assignments": [
+        {
+          "pod": "pod-01",
+          "node": "no-01",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-02",
+          "node": "no-01",
+          "state": "Agendado"
+        }
+      ],
+      "limite": "Atribuição simulada; Agendado não significa Running nem Ready.",
+      "cenario": "Inicial"
+    },
+    {
+      "desired": 6,
+      "scheduled": 4,
+      "pending": 2,
+      "request_mcpu": 500,
+      "remaining": {
+        "no-01": 0,
+        "no-02": 0
+      },
+      "assignments": [
+        {
+          "pod": "pod-01",
+          "node": "no-01",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-02",
+          "node": "no-01",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-03",
+          "node": "no-02",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-04",
+          "node": "no-02",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-05",
+          "node": null,
+          "state": "Pending (modelo)"
+        },
+        {
+          "pod": "pod-06",
+          "node": null,
+          "state": "Pending (modelo)"
+        }
+      ],
+      "limite": "Atribuição simulada; Agendado não significa Running nem Ready.",
+      "cenario": "Expansão solicitada"
+    },
+    {
+      "desired": 6,
+      "scheduled": 6,
+      "pending": 0,
+      "request_mcpu": 500,
+      "remaining": {
+        "no-01": 0,
+        "no-02": 0,
+        "no-03": 0
+      },
+      "assignments": [
+        {
+          "pod": "pod-01",
+          "node": "no-01",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-02",
+          "node": "no-01",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-03",
+          "node": "no-02",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-04",
+          "node": "no-02",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-05",
+          "node": "no-03",
+          "state": "Agendado"
+        },
+        {
+          "pod": "pod-06",
+          "node": "no-03",
+          "state": "Agendado"
+        }
+      ],
+      "limite": "Atribuição simulada; Agendado não significa Running nem Ready.",
+      "cenario": "Capacidade adicional"
+    }
+  ],
+  "fragmentacao": {
+    "desired": 1,
+    "scheduled": 0,
+    "pending": 1,
+    "request_mcpu": 500,
+    "remaining": {
+      "no-01": 400,
+      "no-02": 400
+    },
+    "assignments": [
+      {
+        "pod": "pod-01",
+        "node": null,
+        "state": "Pending (modelo)"
+      }
+    ],
+    "limite": "Atribuição simulada; Agendado não significa Running nem Ready."
+  }
+}

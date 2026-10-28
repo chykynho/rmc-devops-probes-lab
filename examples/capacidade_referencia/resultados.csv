@@ -1,0 +1,4 @@
+cenario,desejadas,agendadas,pendentes,request_mcpu
+Inicial,2,2,0,500
+Expansão solicitada,6,4,2,500
+Capacidade adicional,6,6,0,500
