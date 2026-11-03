@@ -1,0 +1,7 @@
+etapa,evento,alvo,decisao,prontos,min_available,margem_modelo
+0,Inicial,,3 Pods Ready,3,2,1
+1,Eviction solicitada,P1,permitida,2,2,0
+2,Eviction solicitada,P2,bloqueada,2,2,0
+3,Falha involuntária,P3,falha simulada,1,2,0
+4,Reposição pronta,P1,recuperada,2,2,0
+5,Reposição pronta,P3,recuperada,3,2,1

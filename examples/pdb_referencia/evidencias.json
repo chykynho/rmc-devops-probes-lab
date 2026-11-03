@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-02T12:14:33.224210+00:00",
+  "tipo": "simulação local com estados Ready controlados; sem cluster Kubernetes",
+  "base_repositorio": "758e1459bdaafc77f6614d589752f39301b1af6e",
+  "python": "3.12.14",
+  "matplotlib": "3.10.8",
+  "parametros": {
+    "pods": 3,
+    "min_available": 2
+  },
+  "prontos_por_etapa": [
+    3,
+    2,
+    2,
+    1,
+    2,
+    3
+  ],
+  "decisoes_remocao": [
+    "permitida",
+    "bloqueada"
+  ],
+  "codigo_sha256": "4669d0e00875db8b86502d5e315782e64149f5603661fef94b98d5fdd28184b4",
+  "notebook_fonte_sha256": "3d5eee4fd5c3b1602e64e12787f47899b42fe74aa36d1343b908aaa6e53cdbba"
+}

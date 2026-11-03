@@ -1,0 +1,86 @@
+[
+  {
+    "etapa": 0,
+    "evento": "Inicial",
+    "alvo": "",
+    "decisao": "3 Pods Ready",
+    "prontos": 3,
+    "min_available": 2,
+    "margem_modelo": 1,
+    "pods": {
+      "P1": true,
+      "P2": true,
+      "P3": true
+    }
+  },
+  {
+    "etapa": 1,
+    "evento": "Eviction solicitada",
+    "alvo": "P1",
+    "decisao": "permitida",
+    "prontos": 2,
+    "min_available": 2,
+    "margem_modelo": 0,
+    "pods": {
+      "P1": false,
+      "P2": true,
+      "P3": true
+    }
+  },
+  {
+    "etapa": 2,
+    "evento": "Eviction solicitada",
+    "alvo": "P2",
+    "decisao": "bloqueada",
+    "prontos": 2,
+    "min_available": 2,
+    "margem_modelo": 0,
+    "pods": {
+      "P1": false,
+      "P2": true,
+      "P3": true
+    }
+  },
+  {
+    "etapa": 3,
+    "evento": "Falha involuntária",
+    "alvo": "P3",
+    "decisao": "falha simulada",
+    "prontos": 1,
+    "min_available": 2,
+    "margem_modelo": 0,
+    "pods": {
+      "P1": false,
+      "P2": true,
+      "P3": false
+    }
+  },
+  {
+    "etapa": 4,
+    "evento": "Reposição pronta",
+    "alvo": "P1",
+    "decisao": "recuperada",
+    "prontos": 2,
+    "min_available": 2,
+    "margem_modelo": 0,
+    "pods": {
+      "P1": true,
+      "P2": true,
+      "P3": false
+    }
+  },
+  {
+    "etapa": 5,
+    "evento": "Reposição pronta",
+    "alvo": "P3",
+    "decisao": "recuperada",
+    "prontos": 3,
+    "min_available": 2,
+    "margem_modelo": 1,
+    "pods": {
+      "P1": true,
+      "P2": true,
+      "P3": true
+    }
+  }
+]
