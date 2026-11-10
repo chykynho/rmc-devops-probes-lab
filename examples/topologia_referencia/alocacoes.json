@@ -1,0 +1,61 @@
+[
+  {
+    "no_falho": "no-01",
+    "antes": 3,
+    "afetados": 3,
+    "restantes": 0,
+    "pods_afetados": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "pods_restantes": [],
+    "cenario": "Concentradas",
+    "alocacoes": {
+      "P1": "no-01",
+      "P2": "no-01",
+      "P3": "no-01"
+    },
+    "pods_por_no": {
+      "no-01": 3,
+      "no-02": 0,
+      "no-03": 0
+    },
+    "request_mcpu": 500,
+    "allocatable_mcpu": {
+      "no-01": 2000,
+      "no-02": 2000,
+      "no-03": 2000
+    }
+  },
+  {
+    "no_falho": "no-01",
+    "antes": 3,
+    "afetados": 1,
+    "restantes": 2,
+    "pods_afetados": [
+      "P1"
+    ],
+    "pods_restantes": [
+      "P2",
+      "P3"
+    ],
+    "cenario": "Distribuídas",
+    "alocacoes": {
+      "P1": "no-01",
+      "P2": "no-02",
+      "P3": "no-03"
+    },
+    "pods_por_no": {
+      "no-01": 1,
+      "no-02": 1,
+      "no-03": 1
+    },
+    "request_mcpu": 500,
+    "allocatable_mcpu": {
+      "no-01": 2000,
+      "no-02": 2000,
+      "no-03": 2000
+    }
+  }
+]

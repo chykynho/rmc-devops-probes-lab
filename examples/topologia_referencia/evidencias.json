@@ -1,0 +1,47 @@
+{
+  "utc": "2026-11-10T10:34:13.333054+00:00",
+  "tipo": "simulação local; alocações sintéticas controladas; sem scheduler ou cluster",
+  "base_repositorio": "fc5d7cef5faab051f7d701e103866f00692a37b3",
+  "python": "3.12.14",
+  "matplotlib": "3.10.8",
+  "no_falho": "no-01",
+  "request_mcpu": 500,
+  "allocatable_mcpu_por_no": 2000,
+  "replicas": 3,
+  "nos": 3,
+  "resultados": [
+    {
+      "cenario": "Concentradas",
+      "no_falho": "no-01",
+      "antes": 3,
+      "afetados": 3,
+      "restantes": 0
+    },
+    {
+      "cenario": "Distribuídas",
+      "no_falho": "no-01",
+      "antes": 3,
+      "afetados": 1,
+      "restantes": 2
+    }
+  ],
+  "falhas_independentes_por_no": [
+    {
+      "no_falho": "no-01",
+      "concentradas_restantes": 0,
+      "distribuidas_restantes": 2
+    },
+    {
+      "no_falho": "no-02",
+      "concentradas_restantes": 3,
+      "distribuidas_restantes": 2
+    },
+    {
+      "no_falho": "no-03",
+      "concentradas_restantes": 3,
+      "distribuidas_restantes": 2
+    }
+  ],
+  "codigo_sha256": "4f6c740bc995ed5abe02a2744ce8adb6ee7c299712d12cb949ff86e9545498f1",
+  "notebook_fonte_sha256": "5b459b0b40f0914867fc1e408a847fbc6835a453873892e89a9140d655c4c693"
+}
