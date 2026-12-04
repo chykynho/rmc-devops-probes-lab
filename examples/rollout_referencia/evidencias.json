@@ -1,0 +1,22 @@
+{
+  "tipo": "modelo_didatico",
+  "replicas": 3,
+  "maxSurge": 1,
+  "nova_pronta": false,
+  "maxUnavailable_0": [
+    3,
+    3,
+    3
+  ],
+  "maxUnavailable_1": [
+    3,
+    3,
+    2
+  ],
+  "nao_executado": [
+    "Kubernetes",
+    "controller",
+    "readiness real",
+    "tráfego"
+  ]
+}
