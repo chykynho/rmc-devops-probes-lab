@@ -1,0 +1,10 @@
+{
+  "tipo": "simulação discreta, sem cluster",
+  "inicio_aplicacao_s": 30,
+  "sem_startup": "Restart",
+  "com_startup": "Ready",
+  "janela_nominal_s": 60,
+  "primeira_tentativa_modelo_s": 0,
+  "restart_liveness_modelo_s": 4,
+  "ultimo_fracasso_startup_modelo_s": 55
+}

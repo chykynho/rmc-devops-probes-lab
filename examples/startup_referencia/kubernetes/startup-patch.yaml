@@ -1,0 +1,9 @@
+spec:
+  template:
+    spec:
+      containers:
+      - name: web
+        startupProbe:
+          httpGet: {path: /, port: 8080}
+          periodSeconds: 5
+          failureThreshold: 12

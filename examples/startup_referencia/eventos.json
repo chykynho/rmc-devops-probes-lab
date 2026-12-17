@@ -1,0 +1,251 @@
+[
+  {
+    "inicio_s": 4,
+    "startup_probe": false,
+    "estado_modelo": "Ready",
+    "evento_s": 4,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 2,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 4,
+        "probe": "liveness",
+        "resultado": "sucesso"
+      }
+    ]
+  },
+  {
+    "inicio_s": 4,
+    "startup_probe": true,
+    "estado_modelo": "Ready",
+    "evento_s": 5,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 5,
+        "probe": "startup",
+        "resultado": "sucesso"
+      }
+    ]
+  },
+  {
+    "inicio_s": 15,
+    "startup_probe": false,
+    "estado_modelo": "Restart",
+    "evento_s": 4,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 2,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 4,
+        "probe": "liveness",
+        "resultado": "falha"
+      }
+    ]
+  },
+  {
+    "inicio_s": 15,
+    "startup_probe": true,
+    "estado_modelo": "Ready",
+    "evento_s": 15,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 5,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 10,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 15,
+        "probe": "startup",
+        "resultado": "sucesso"
+      }
+    ]
+  },
+  {
+    "inicio_s": 30,
+    "startup_probe": false,
+    "estado_modelo": "Restart",
+    "evento_s": 4,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 2,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 4,
+        "probe": "liveness",
+        "resultado": "falha"
+      }
+    ]
+  },
+  {
+    "inicio_s": 30,
+    "startup_probe": true,
+    "estado_modelo": "Ready",
+    "evento_s": 30,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 5,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 10,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 15,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 20,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 25,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 30,
+        "probe": "startup",
+        "resultado": "sucesso"
+      }
+    ]
+  },
+  {
+    "inicio_s": 90,
+    "startup_probe": false,
+    "estado_modelo": "Restart",
+    "evento_s": 4,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 2,
+        "probe": "liveness",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 4,
+        "probe": "liveness",
+        "resultado": "falha"
+      }
+    ]
+  },
+  {
+    "inicio_s": 90,
+    "startup_probe": true,
+    "estado_modelo": "Restart",
+    "evento_s": 55,
+    "tentativas": [
+      {
+        "segundo": 0,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 5,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 10,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 15,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 20,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 25,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 30,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 35,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 40,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 45,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 50,
+        "probe": "startup",
+        "resultado": "falha"
+      },
+      {
+        "segundo": 55,
+        "probe": "startup",
+        "resultado": "falha"
+      }
+    ]
+  }
+]

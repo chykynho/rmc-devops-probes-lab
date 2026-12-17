@@ -1,0 +1,9 @@
+inicio_s,startup_probe,estado_modelo,evento_s
+4,False,Ready,4
+4,True,Ready,5
+15,False,Restart,4
+15,True,Ready,15
+30,False,Restart,4
+30,True,Ready,30
+90,False,Restart,4
+90,True,Restart,55
